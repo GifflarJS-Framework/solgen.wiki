@@ -2,7 +2,7 @@
     <img src="https://i.imgur.com/mwbuYqE.png" alt="gifflar banner"/>
 </div>
 
-# Gifflar library
+# Gifflar Library Docs
 
 Welcome to Documentation page of Gifflar Library, a library that allows to generate smart contracts on the fly through JSON modelation. See what you can learn here:
 
