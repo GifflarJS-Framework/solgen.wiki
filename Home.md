@@ -1,7 +1,6 @@
 <div align="center">
-    <img src="https://i.imgur.com/mwbuYqE.png" alt="gifflar banner"/>
+    <img src="https://i.imgur.com/1ZqXJUw.png" alt="gifflar banner"/>
 </div>
-
 # Solgen Docs
 
 Welcome to Documentation page of Solgen Library, a Gifflar library that allows to generate smart contracts on the fly through JSON modelation. See what you can learn here:
